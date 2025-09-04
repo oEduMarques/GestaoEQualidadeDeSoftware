@@ -1,6 +1,5 @@
 package calculadora;
 
-import org.example.calculadora.Calculadora;
 import org.junit.Before;
 import org.junit.Test;
 
